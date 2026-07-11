@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/jyodroid/AndroidStudioProjects/chatApp/**)",
+      "Read(//Users/jyodroid/AndroidStudioProjects/chatApp/core/**)"
+    ]
+  }
+}
